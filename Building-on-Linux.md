@@ -21,7 +21,7 @@ cd SIMMProgrammer
 Get the source code you need:
 
 ```
-git clone https://github.com/dougg3/mac-rom-simm-programmer.git
+git clone https://github.com/dougg3/mac-rom-simm-programmer.software.git
 hg clone https://github.com/dougg3/doug-qextserialport-linuxnotifications
 ```
 
